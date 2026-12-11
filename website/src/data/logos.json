@@ -632,6 +632,11 @@
   "checked": "2026-12-11",
   "hash": "2d37f8af578e7a81"
  },
+ "digitalvalut-logos": {
+  "source": "https://digitalvalut.github.io/logos-protocol/modifica-apple-touch-icon.png",
+  "checked": "2026-12-11",
+  "hash": "adfa70c225544ade"
+ },
  "dino": {
   "source": "https://dino.im/favicon.ico",
   "checked": "2026-12-11",

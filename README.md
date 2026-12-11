@@ -92,6 +92,7 @@ Messages go straight from one device to another, with no server to control or fa
 
 - **[Berty](https://berty.tech/)** - Peer-to-peer messenger that works with or without internet access, with no phone number or email.
 - **[Briar](https://briarproject.org/)** - Peer-to-peer messenger that syncs over Tor, Wi-Fi or Bluetooth, so it keeps working when the internet is down.
+- **[DigitalValut Logos](https://digitalvalut.github.io/logos-protocol/)** - Peer-to-peer messenger for chat, calls and files, with no account and no phone number; its signalling protocol is modelled in Tamarin, ProVerif and TLA+. <sub>Android · Web · Apache-2.0 · [F-Droid](https://f-droid.org/packages/io.github.digitalvalut.logos/)</sub>
 - **[Tinfoil Chat](https://github.com/maqp/tfc)** - Onion-routed messaging system that keeps keys on separate, isolated computers to resist endpoint compromise.
 - **[Tox](https://tox.chat/)** - Peer-to-peer protocol for encrypted chat and calls, with no central servers or accounts. <sub>GPL-3.0</sub>
 
